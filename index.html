@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Ambar Kachale | Elite PhD Admissions & Research Consultancy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0A2647;
+            --secondary: #2C5530;
+            --accent: #B31942;
+            --light: #F8F9FA;
+            --gray: #6C757D;
+            --light-gray: #E9ECEF;
+            --gold: #D4AF37;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: white;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .logo-icon {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+        
+        nav {
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 16px;
+            transition: all 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            left: 0;
+            bottom: 0;
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--primary);
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .cta-button {
+            background-color: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid var(--accent);
+            display: inline-block;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(179, 25, 66, 0.2);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 120px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.03;
+        }
+        
+        .hero-content {
+            max-width: 750px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .hero-badge i {
+            color: var(--accent);
+            margin-right: 8px;
+        }
+        
+        .hero-badge.nature {
+            background: linear-gradient(135deg, #B31942 0%, #8a1434 100%);
+            color: white;
+        }
+        
+        .hero-badge.nature i {
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 3.8rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+        
+        .hero h1 span {
+            color: var(--accent);
+            position: relative;
+        }
+        
+        .hero h1 span:after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: rgba(179, 25, 66, 0.2);
+            z-index: -1;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--gray);
+            margin-bottom: 40px;
+            max-width: 650px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .secondary-button {
+            background-color: transparent;
+            color: var(--primary);
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+            display: inline-block;
+        }
+        
+        .secondary-button:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Credentials Section */
+        .credentials {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin-bottom: 60px;
+        }
+        
+        .cred-card {
+            background-color: var(--light);
+            padding: 40px 35px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--accent);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cred-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .cred-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(179, 25, 66, 0.05) 0%, rgba(10, 38, 71, 0.05) 100%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .cred-card:hover:before {
+            opacity: 1;
+        }
+        
+        .cred-icon {
+            font-size: 3rem;
+            margin-bottom: 25px;
+            color: var(--accent);
+        }
+        
+        .cred-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cred-card p {
+            color: var(--gray);
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cred-highlight {
+            background-color: rgba(212, 175, 55, 0.1);
+            padding: 8px 15px;
+            border-radius: 5px;
+            border-left: 3px solid var(--gold);
+            margin-top: 15px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Lindau Spotlight */
+        .lindau-spotlight {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--primary) 0%, #1a3a6c 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .lindau-spotlight:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.05;
+        }
+        
+        .lindau-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .lindau-text h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+        }
+        
+        .lindau-text h2 span {
+            color: var(--gold);
+        }
+        
+        .lindau-text p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .lindau-feature {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 4px solid var(--gold);
+        }
+        
+        .lindau-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gold);
+            display: block;
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.8);
+            margin-top: 10px;
+        }
+        
+        .lindau-image {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .lindau-icon {
+            font-size: 5rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+        }
+        
+        .lindau-image h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        /* Publications Section */
+        .publications {
+            padding: 100px 0;
+            background-color: var(--light);
+        }
+        
+        .publications-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .publication-item {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border-left: 4px solid transparent;
+        }
+        
+        .publication-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-left-color: var(--accent);
+        }
+        
+        .pub-journal {
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .pub-journal.nature {
+            background-color: #B31942;
+            color: white;
+        }
+        
+        .pub-journal.science {
+            background-color: #3C7D9E;
+            color: white;
+        }
+        
+        .pub-journal.nar {
+            background-color: #2C5530;
+            color: white;
+        }
+        
+        .pub-journal.nat-struct {
+            background-color: #6C3483;
+            color: white;
+        }
+        
+        .pub-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        
+        .pub-authors {
+            color: var(--gray);
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+        
+        .pub-authors strong {
+            color: var(--primary);
+        }
+        
+        .pub-info {
+            color: var(--gray);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .pub-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .pub-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .pub-link:hover {
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+        
+        .profile-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 30px;
+            background-color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .profile-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            color: var(--accent);
+        }
+        
+        .profile-link i {
+            font-size: 1.3rem;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+        }
+        
+        .service-card {
+            background-color: var(--light);
+            padding: 45px 35px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border-top: 4px solid var(--accent);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(179, 25, 66, 0.05) 0%, rgba(10, 38, 71, 0.05) 100%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .service-card:hover:before {
+            opacity: 1;
+        }
+        
+        .service-icon {
+            font-size: 2.8rem;
+            color: var(--accent);
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .service-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .service-card p {
+            color: var(--gray);
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .price-tag {
+            font-size: 2.5rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin: 25px 0;
+            display: flex;
+            align-items: baseline;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .price-currency {
+            font-size: 1.3rem;
+            margin-right: 5px;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin: 25px 0;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .service-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+        }
+        
+        .service-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-features li i {
+            color: var(--secondary);
+            margin-right: 12px;
+            font-size: 0.95rem;
+        }
+        
+        /* Detailed About Section */
+        .about-detailed {
+            padding: 100px 0;
+            background-color: var(--light);
+        }
+        
+        .about-timeline {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .about-timeline:before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            height: 100%;
+            width: 2px;
+            background-color: var(--accent);
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 30px;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .timeline-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            flex-grow: 1;
+        }
+        
+        .timeline-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        
+        .timeline-date {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .timeline-content p {
+            color: var(--gray);
+            margin-bottom: 10px;
+        }
+        
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .award-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .award-icon {
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+        }
+        
+        .contact-info h2 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+        }
+        
+        .contact-info p {
+            color: var(--gray);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .contact-details {
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        
+        .contact-icon {
+            background-color: var(--light);
+            color: var(--accent);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+        
+        .contact-item:hover .contact-icon {
+            background-color: var(--accent);
+            color: white;
+            transform: scale(1.1);
+        }
+        
+        .contact-text h4 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+        
+        .contact-text p {
+            color: var(--gray);
+            margin: 0;
+        }
+        
+        .current-affiliation {
+            background-color: rgba(163, 193, 173, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #A3C1AD;
+            margin-top: 40px;
+        }
+        
+        .current-affiliation h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .contact-form {
+            background-color: var(--light);
+            padding: 45px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .contact-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--primary);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            border: 1px solid var(--light-gray);
+            border-radius: 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            transition: all 0.3s;
+            background-color: white;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(179, 25, 66, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 180px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 80px 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.03;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .footer-logo {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            color: white;
+        }
+        
+        .footer-logo span {
+            color: var(--accent);
+        }
+        
+        .footer-about p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.2rem;
+        }
+        
+        .social-link:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        .footer-links h3, .footer-contact h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: white;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .footer-links h3:after, .footer-contact h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--accent);
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .footer-links a i {
+            font-size: 0.8rem;
+            color: var(--accent);
+        }
+        
+        .footer-contact p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .footer-contact i {
+            color: var(--accent);
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 1100px) {
+            .hero h1 {
+                font-size: 3.2rem;
+            }
+            
+            .lindau-content, .contact-container {
+                gap: 50px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .about-timeline:before {
+                left: 25px;
+            }
+            
+            .timeline-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+                margin-right: 25px;
+            }
+            
+            .lindau-content, .contact-container {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .lindau-image {
+                order: -1;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-wrap: wrap;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                order: 2;
+            }
+            
+            .logo {
+                order: 1;
+                flex-grow: 1;
+            }
+            
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                order: 3;
+                margin-top: 20px;
+                background-color: white;
+                padding: 25px;
+                border-radius: 10px;
+                box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin-bottom: 15px;
+            }
+            
+            .cta-button {
+                order: 1;
+                margin-left: auto;
+                margin-right: 20px;
+            }
+            
+            .hero {
+                padding: 160px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .credentials-grid, .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .lindau-stats {
+                flex-direction: column;
+                gap: 25px;
+            }
+            
+            .contact-form {
+                padding: 35px 25px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 150px 0 70px;
+            }
+            
+            .credentials, .lindau-spotlight, .publications, .services, .about-detailed, .contact {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .service-card, .contact-form, .timeline-content {
+                padding: 30px 25px;
+            }
+            
+            .profile-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .profile-link {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .stagger-delay-1 { transition-delay: 0.1s; }
+        .stagger-delay-2 { transition-delay: 0.2s; }
+        .stagger-delay-3 { transition-delay: 0.3s; }
+        .stagger-delay-4 { transition-delay: 0.4s; }
+        .stagger-delay-5 { transition-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                Ambar<span>Kachale</span>
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#credentials">Credentials</a></li>
+                    <li><a href="#lindau">Lindau Meeting</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">My Journey</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="cta-button">Book Strategy Call</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badges">
+                    <div class="hero-badge nature">
+                        <i class="fas fa-crown"></i> Nature & Science Author
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-trophy"></i> Lindau Nobel Laureate Meeting
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-university"></i> Harvard & Cambridge
+                    </div>
+                </div>
+                
+                <h1>From Narayangaon to Cambridge: <span>A Journey of Research Excellence</span></h1>
+                <p>Strategic PhD admissions and research consultancy founded by Dr. Ambar Kachale. From a small village in Maharashtra to Harvard and Cambridge - leveraging my unique journey to guide you to top global institutions.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="cta-button">Explore Premium Services</a>
+                    <a href="#contact" class="secondary-button">Schedule Discovery Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section class="credentials" id="credentials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Elite Academic Credentials</h2>
+                <p>Documented Excellence in Molecular Biology & Genetics Research</p>
+            </div>
+            
+            <div class="credentials-grid">
+                <div class="cred-card fade-in">
+                    <div class="cred-icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3>PhD in Molecular & Cell Biology</h3>
+                    <p><strong>University of South Bohemia & Biology Centre CAS, Czech Republic</strong></p>
+                    <p>Awarded June 2023 with distinction. Doctoral thesis: "Short tRNA anticodon stem allows C:A wobble and stop codon reassignment."</p>
+                    <div class="cred-highlight">
+                        <strong>Supervisor:</strong> Prof. RNDr. Julius Lukes, CSc
+                    </div>
+                </div>
+                
+                <div class="cred-card fade-in stagger-delay-1">
+                    <div class="cred-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Dean's Award for Best PhD Thesis</h3>
+                    <p><strong>Faculty of Science, University of South Bohemia</strong></p>
+                    <p>Awarded for "excellent research results" in the field of Molecular and Cell Biology and Genetics, recognizing groundbreaking work on genetic code evolution.</p>
+                    <div class="cred-highlight">
+                        <strong>Highest departmental honor</strong> for doctoral research excellence
+                    </div>
+                </div>
+                
+                <div class="cred-card fade-in stagger-delay-2">
+                    <div class="cred-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Current Research Positions</h3>
+                    <p><strong>Postdoctoral Researcher</strong> - Harvard University, USA (2023-Present)<br>
+                       <strong>Department of Biochemistry</strong> - University of Cambridge, UK (Current)</p>
+                    <p>RNA Molecular and Structural Biology research at Harvard, continuing at Cambridge's Biochemistry Department.</p>
+                    <div class="cred-highlight">
+                        Dual expertise in European and American research systems
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lindau Nobel Laureate Meeting -->
+    <section class="lindau-spotlight" id="lindau">
+        <div class="container">
+            <div class="lindau-content">
+                <div class="lindau-text">
+                    <h2>72nd Lindau Nobel Laureate Meeting: <span>A Global Honor</span></h2>
+                    <p>Selected through a rigorous global multi-step selection process as <strong>one of only 25 early-career scientists worldwide</strong> to present research at this prestigious gathering.</p>
+                    
+                    <div class="lindau-feature">
+                        <p>Delivered a talk on <strong>"tRNA with short anticodon stem allows stop codon reassignment"</strong> to an audience of <strong>40 Nobel Laureates</strong> and 600 international scientists from 100+ countries.</p>
+                    </div>
+                    
+                    <p>This exclusive invitation represents global recognition of research excellence and potential for future scientific leadership. The Lindau Meetings serve as a unique platform for cross-generational scientific dialogue between Nobel laureates and the world's most promising young researchers.</p>
+                    
+                    <div class="lindau-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">25</span>
+                            <span class="stat-label">Selected Scientists<br>Worldwide</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">40</span>
+                            <span class="stat-label">Nobel Laureates<br>in Attendance</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">72</span>
+                            <span class="stat-label">Years of Scientific<br>Dialogue</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lindau-image fade-in">
+                    <div class="lindau-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Certificate of Attendance</h3>
+                    <p style="color: rgba(255,255,255,0.9); margin-bottom: 15px;">72nd Lindau Nobel Laureate Meeting</p>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Lindau, Germany | 25-30 June 2023</p>
+                    <div style="margin-top: 25px; padding: 15px; background-color: rgba(0,0,0,0.2); border-radius: 8px;">
+                        <p style="color: var(--gold); font-size: 0.9rem; margin: 0;"><i class="fas fa-quote-left"></i> Global recognition of research excellence and scientific potential <i class="fas fa-quote-right"></i></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="publications" id="publications">
+        <div class="container">
+            <div class="section-title">
+                <h2>Selected Publications</h2>
+                <p>First-Author and Co-Author Papers in Leading Scientific Journals</p>
+            </div>
+            
+            <div class="publications-container">
+                <div class="publication-item fade-in">
+                    <span class="pub-journal nature">Nature</span>
+                    <h4 class="pub-title">Short tRNA anticodon stem and mutant eRF1 allow stop codon reassignment</h4>
+                    <p class="pub-authors"><strong>Kachale, A.</strong>, Pavlíková, Z., Nenarokova, A., Durante, I. M., Roithová, A., Miletinová, P., Záhonová, K., Nenarokov, S., Votýpka, J., Horáková, E., Ross, R., Yurchenko, V., Beznosková, P., Paris, Z., Valášek, L. S. & Lukeš, J.</p>
+                    <p class="pub-info">Nature 613(7945), 751-758 (2023) - Including Cover Feature</p>
+                    <div class="pub-links">
+                        <a href="https://www.nature.com/articles/s41586-022-05584-2" class="pub-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read in Nature
+                        </a>
+                        <a href="#" class="pub-link">
+                            <i class="fas fa-quote-right"></i> Cover Feature
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="publication-item fade-in stagger-delay-1">
+                    <span class="pub-journal science">Science</span>
+                    <h4 class="pub-title">Multiple protonation events partition the RNA structural equilibria that impacts SARS coronaviruses frameshifting rate</h4>
+                    <p class="pub-authors">Pham, V., <strong>Kachale, A.</strong>, Salguero, C., Berg, K., Tsantilas, A., Godin, K., Law, G. & D'Souza, V.</p>
+                    <p class="pub-info">Science (2025) - In Revision</p>
+                </div>
+                
+                <div class="publication-item fade-in stagger-delay-2">
+                    <span class="pub-journal nar">Nucleic Acids Research</span>
+                    <h4 class="pub-title">Frequent occurrence and predicted functions of tRNAs with short anticodon stems in bacteria and phages: expanded hyperwobble hypothesis</h4>
+                    <p class="pub-authors"><strong>Kachale, A.</strong>, Nandipati, S., Fakih, F., Paris, Z., Valášek, L. S., Yurchenko, V., Eliáš, M., Koonin, E. V., Lukes, J. & Butenko, A.</p>
+                    <p class="pub-info">Nucleic Acids Research (2025) - In Revision</p>
+                </div>
+                
+                <div class="publication-item fade-in stagger-delay-3">
+                    <span class="pub-journal nat-struct">Nature Structural & Molecular Biology</span>
+                    <h4 class="pub-title">Ribosomal A-site interactions with near-cognate tRNAs drive stop codon readthrough</h4>
+                    <p class="pub-authors">Pavlíková, Z., Miletinova, P., Pospisilova, K., Roithova, A., Zahonova, K., Durante, I., <strong>Kachale, A.</strong>, Becker, T., Lukes, J., Paris, Z., Beznoskova, P. & Valasek, L. S.</p>
+                    <p class="pub-info">Nature Molecular & Structural Biology 32(4), 662-674 (2025)</p>
+                    <div class="pub-links">
+                        <a href="#" class="pub-link">
+                            <i class="fas fa-external-link-alt"></i> Read Article
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="profile-links">
+                    <a href="https://scholar.google.com/citations?user=B08DYHIAAAAJ&hl=en" class="profile-link" target="_blank">
+                        <i class="fas fa-graduation-cap"></i> Google Scholar Profile
+                    </a>
+                    <a href="https://www.linkedin.com/in/ambar-kachale" class="profile-link" target="_blank">
+                        <i class="fab fa-linkedin"></i> LinkedIn Profile
+                    </a>
+                    <a href="#" class="profile-link">
+                        <i class="fas fa-file-pdf"></i> Full Publication List
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Consultancy Services</h2>
+                <p>Strategic Investment for Your Research Career Success</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Comprehensive PhD Admissions Mentorship</h3>
+                    <p>End-to-end strategic guidance for applications to top-tier PhD programs in the US, Europe, and UK</p>
+                    <div class="price-tag">
+                        <span class="price-currency">₹</span>3,00,000
+                    </div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Strategic university & supervisor selection</li>
+                        <li><i class="fas fa-check"></i> SOP/CV iterative refinement (6+ rounds)</li>
+                        <li><i class="fas fa-check"></i> Mock interviews with Nature/Science-level scrutiny</li>
+                        <li><i class="fas fa-check"></i> 5 dedicated coaching sessions over 3 months</li>
+                        <li><i class="fas fa-check"></i> Unlimited email support throughout process</li>
+                        <li><i class="fas fa-check"></i> Funding proposal guidance & strategy</li>
+                        <li><i class="fas fa-check"></i> Post-interview strategy & negotiation guidance</li>
+                    </ul>
+                    <a href="#contact" class="cta-button" style="display: block; text-align: center; margin-top: 20px;">Enquire Now</a>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Thesis & Dissertation Writing Review</h3>
+                    <p>Expert structural and scientific review of PhD/Master's theses for publication readiness</p>
+                    <div class="price-tag">
+                        <span class="price-currency">₹</span>75,000
+                    </div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Comprehensive structural and logical flow analysis</li>
+                        <li><i class="fas fa-check"></i> Scientific argument strengthening and clarity enhancement</li>
+                        <li><i class="fas fa-check"></i> Publication-ready manuscript preparation from thesis</li>
+                        <li><i class="fas fa-check"></i> Defense presentation preparation and practice</li>
+                        <li><i class="fas fa-check"></i> Two rounds of detailed feedback with actionable revisions</li>
+                        <li><i class="fas fa-check"></i> Journal selection strategy based on thesis content</li>
+                    </ul>
+                    <a href="#contact" class="cta-button" style="display: block; text-align: center; margin-top: 20px;">Learn More</a>
+                </div>
+                
+                <div class="service-card fade-in stagger-delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Article Writing & Review Service</h3>
+                    <p>High-impact manuscript preparation and review for top journal submissions</p>
+                    <div class="price-tag">
+                        <span class="price-currency">₹</span>25,000<span style="font-size: 1rem; margin-left: 5px;">/paper</span>
+                    </div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Manuscript structuring for target journal impact</li>
+                        <li><i class="fas fa-check"></i> Results interpretation and compelling narrative development</li>
+                        <li><i class="fas fa-check"></i> Strategic response to reviewer comments</li>
+                        <li><i class="fas fa-check"></i> Journal selection strategy for maximum impact</li>
+                        <li><i class="fas fa-check"></i> Cover letter and highlights drafting</li>
+                        <li><i class="fas fa-check"></i> Figure preparation and visualization guidance</li>
+                    </ul>
+                    <a href="#contact" class="cta-button" style="display: block; text-align: center; margin-top: 20px;">Discuss Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed About Section -->
+    <section class="about-detailed" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Journey: From Narayangaon to Cambridge</h2>
+                <p>A Path of Research Excellence Against All Odds</p>
+            </div>
+            
+            <div class="about-timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Early Years</span>
+                        <h3>Roots in Narayangaon, Maharashtra</h3>
+                        <p>Born and raised in the small village of Narayangaon, where access to advanced scientific resources was limited. Early education in local schools laid the foundation for a curiosity-driven approach to science.</p>
+                        <p><strong>Lesson:</strong> Resourcefulness and determination can overcome geographical limitations in pursuing scientific excellence.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in stagger-delay-1">
+                    <div class="timeline-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2011 - 2016</span>
+                        <h3>University of Pune, India</h3>
+                        <p>Bachelor's and Master's degrees at Modern College of Art, Commerce and Science. Conducted research on antibiotic production, biofilm formation, and keratin-degrading bacteria.</p>
+                        <p><strong>Achievement:</strong> Awarded for outstanding student with highest total in Master of Science. Ranked 37th All India in CSIR National Entrance Test.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in stagger-delay-2">
+                    <div class="timeline-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 - 2017</span>
+                        <h3>National Centre for Cell Science, Pune</h3>
+                        <p>Junior Research Fellow working on prostate and ovarian cancer detection using exosomes under Dr. Sharmila Bapat.</p>
+                        <p><strong>Transition:</strong> From theoretical knowledge to applied cancer biology research, developing practical laboratory skills.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in stagger-delay-3">
+                    <div class="timeline-icon">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2017 - 2023</span>
+                        <h3>PhD in Czech Republic: Breaking International Barriers</h3>
+                        <p>Doctoral research at University of South Bohemia & Biology Centre CAS under Prof. Julius Lukes. First-author Nature publication on stop codon reassignment.</p>
+                        <p><strong>Achievements:</strong> Dean's Award for Best PhD Thesis, GAJU research grants, publications in top journals.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in stagger-delay-4">
+                    <div class="timeline-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">June 2023</span>
+                        <h3>Lindau Nobel Laureate Meeting</h3>
+                        <p>Selected as one of 25 scientists worldwide to present research to 40 Nobel Laureates in Germany. Global recognition of research excellence.</p>
+                        <p><strong>Milestone:</strong> From village classrooms to sharing research with Nobel Prize winners - a testament to the global nature of scientific excellence.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in stagger-delay-5">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - Present</span>
+                        <h3>Harvard & Cambridge: The Pinnacle of Research</h3>
+                        <p>Postdoctoral research at Harvard University in RNA Molecular and Structural Biology, continuing at University of Cambridge Department of Biochemistry.</p>
+                        <p><strong>Journey Complete:</strong> From Narayangaon to the world's most prestigious research institutions, demonstrating that geographical origins don't define scientific potential.</p>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 50px; text-align: center;">
+                    <div style="background-color: rgba(179, 25, 66, 0.1); padding: 40px; border-radius: 10px; border-left: 4px solid var(--accent);">
+                        <h3 style="color: var(--primary); margin-bottom: 20px;">Why My Journey Matters for Your Success</h3>
+                        <p style="color: var(--gray); font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+                            I understand the unique challenges faced by students from non-traditional backgrounds pursuing elite research careers. My journey from a small Indian village to Harvard and Cambridge has equipped me with insights into navigating cultural, geographical, and systemic barriers that most consultants have never experienced. I don't just understand the theory of PhD admissions - I've lived the entire journey.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact & Consultation</h2>
+                <p>Begin Your Journey to Research Excellence</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Schedule Your Discovery Session</h2>
+                    <p>Book a complimentary 30-minute consultation to discuss your research ambitions and determine how my strategic guidance can help you achieve your goals at elite global institutions.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Harvard Email</h4>
+                                <p>ambar_kachale@fas.harvard.edu</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Alternate Email</h4>
+                                <p>ambarkachale@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Current Institutional Affiliation</h4>
+                                <p>Department of Biochemistry<br>University of Cambridge, United Kingdom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Service Availability</h4>
+                                <p>Available for clients worldwide via Zoom/Teams<br>Limited mentoring spots for 2025-2026 cycle</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="current-affiliation">
+                        <h4>Why My Background Is Your Advantage</h4>
+                        <p>Having navigated the entire journey from a small village to elite global institutions, I provide guidance that understands both the technical requirements of PhD applications and the unspoken cultural nuances of international academic systems. My recent Nature/Science publications and current Cambridge position ensure my advice reflects the cutting edge of what top institutions seek.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in">
+                    <h3>Send a Detailed Inquiry</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required placeholder="Your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required placeholder="Your email address">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="current-status">Current Academic Status</label>
+                            <select id="current-status" class="form-control" required>
+                                <option value="" disabled selected>Select your current status</option>
+                                <option value="masters">Master's Student</option>
+                                <option value="phd-applicant">PhD Applicant (Applying Soon)</option>
+                                <option value="phd-candidate">PhD Candidate (Current Student)</option>
+                                <option value="postdoc">Postdoctoral Researcher</option>
+                                <option value="faculty">Faculty/Research Scientist</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service-interest">Primary Service Interest</label>
+                            <select id="service-interest" class="form-control" required>
+                                <option value="" disabled selected>Select service of interest</option>
+                                <option value="phd-mentorship">PhD Admissions Mentorship (₹3,00,000)</option>
+                                <option value="thesis-review">Thesis & Dissertation Review (₹75,000)</option>
+                                <option value="article-writing">Article Writing & Review (₹25,000/paper)</option>
+                                <option value="multiple">Multiple Services</option>
+                                <option value="not-sure">Need Guidance on Options</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Research Background & Goals</label>
+                            <textarea id="message" class="form-control" placeholder="Please describe your research background, target programs/institutions, timeline, and specific challenges you're facing..." rows="5"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%; padding: 18px; font-size: 1.1rem;">Send Detailed Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Ambar<span>Kachale</span></div>
+                    <p>Elite PhD admissions and research consultancy founded by Dr. Ambar Kachale, Nature/Science author, Lindau Nobel Laureate Meeting alumnus, and Harvard-trained, Cambridge-based researcher.</p>
+                    <p>Strategic guidance for aspiring researchers targeting top global institutions in molecular biology, genetics, biochemistry, and life sciences.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://scholar.google.com/citations?user=B08DYHIAAAAJ&hl=en" class="social-link" target="_blank" title="Google Scholar">
+                            <i class="fas fa-graduation-cap"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ambar-kachale" class="social-link" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:ambar_kachale@fas.harvard.edu" class="social-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Consultancy Services</h3>
+                    <ul>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> PhD Admissions Mentorship</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Thesis & Dissertation Review</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Article Writing & Review</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Research Proposal Development</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Academic Career Strategy</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Interview Preparation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-envelope"></i> <strong>Primary:</strong> ambar_kachale@fas.harvard.edu</p>
+                    <p><i class="fas fa-envelope"></i> <strong>Alternate:</strong> ambarkachale@gmail.com</p>
+                    <p><i class="fas fa-university"></i> <strong>Current Affiliation:</strong> Department of Biochemistry, University of Cambridge</p>
+                    <p><i class="fas fa-globe"></i> <strong>Service Reach:</strong> Clients worldwide via remote consultation</p>
+                    <p><i class="fas fa-clock"></i> <strong>Response Time:</strong> 24-48 hours for initial inquiries</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Dr. Ambar Kachale Research Consultancy. All rights reserved.</p>
+                <p>Nature, Science, Harvard University, and University of Cambridge are registered trademarks of their respective owners. This consultancy is independently operated.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Form submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const service = document.getElementById('service-interest').value;
+            
+            // In a real implementation, you would send this data to a server
+            // For now, we'll show a success message
+            alert(`Thank you, ${name}! Your inquiry about ${getServiceText(service)} has been received. I will contact you at ${email} within 24-48 hours to schedule our discovery session.`);
+            
+            // Reset the form
+            contactForm.reset();
+        });
+        
+        function getServiceText(value) {
+            const services = {
+                'phd-mentorship': 'PhD Admissions Mentorship (₹3,00,000)',
+                'thesis-review': 'Thesis & Dissertation Review (₹75,000)',
+                'article-writing': 'Article Writing & Review (₹25,000/paper)',
+                'multiple': 'Multiple Services',
+                'not-sure': 'General Guidance'
+            };
+            return services[value] || 'your selected service';
+        }
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.08)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            }
+        });
+        
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Add loading animation to page
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+            
+            // Animate hero content
+            const heroContent = document.querySelector('.hero-content');
+            heroContent.style.opacity = '0';
+            heroContent.style.transform = 'translateY(20px)';
+            heroContent.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            
+            setTimeout(() => {
+                heroContent.style.opacity = '1';
+                heroContent.style.transform = 'translateY(0)';
+            }, 300);
+        });
+    </script>
+</body>
+</html>
